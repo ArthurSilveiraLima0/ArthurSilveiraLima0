@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá, eu sou Arthur 👋
 
-<!--
-**ArthurSilveiraLima0/ArthurSilveiraLima0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Automação e dados com Python para pequenas empresas.**
+Entrega rápida, código documentado e escopo combinado por escrito.
 
-Here are some ideas to get you started:
+## O que eu faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Automação de planilhas e relatórios**: junto várias planilhas, calculo indicadores e gero relatórios prontos em Excel ou PDF.
+- **Raspagem de dados (web scraping)**: coleto informações de sites e entrego em planilha organizada.
+- **Análise de dados e machine learning**: análises, classificação e previsões explicadas de forma clara.
+
+## Tecnologias
+
+Python · pandas · scikit-learn · Playwright · FastAPI · Git · Linux
+
+## Projetos em destaque
+
+Em breve: estou publicando os primeiros projetos de portfólio.
+
+## Como trabalhamos
+
+1. Você me conta o problema.
+2. Combinamos escopo, prazo e valor por escrito.
+3. Eu entrego com documentação e instruções de uso.
